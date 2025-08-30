@@ -10,7 +10,7 @@ Digital media exposure, including social networking and online recipe platforms,
 ## 🍗 Methods
 
 ### Data Collection and Manipulation
-- Recipe ingredients, macronutrients, and reviews were scraped and collected from a popular online recipe-sharing platform, Allrecipes.com.  
+- Recipe ingredients, macronutrients, and reviews were scraped and collected from a popular online recipe-sharing platform, [Allrecipes.com](https://www.allrecipes.com/).  
 - Sentiment scores were calculated with the textblob model in Python.
 
 ### Regression Analysis: Do individual ingredients or ingredient-pairs have a significant impact on sentiment?
